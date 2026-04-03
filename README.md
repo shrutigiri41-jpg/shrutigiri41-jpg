@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**shrutigiri41-jpg/shrutigiri41-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Shruti 👋  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Data Professional | AI Enthusiast  
+
+About Me:
+	
+🔭From rebuilding my career to building intelligent systems — this is my journey into data & AI.
+
+👯while Breaking into Data Analytics, Data Science & Generative AI, my strong focus is on real-world problem solving.
+
+🚀I’m building hands-on projects in Machine Learning, Deep Learning, NLP & GenAI — turning curiosity into capability and 
+ data into decisions.  
+
+
+
+
+## Tech Stack
+#### 📊 Data Analysis & Visualization
+	- Pandas, NumPy, Power BI, Excel
+
+#### 🤖 Machine Learning & AI
+	- Machine Learning, Deep Learning, Natural Language Processing (NLP), Generative AI (GenAI)
+
+
+#### 📚 Currently Exploring
+- Advanced Deep Learning
+- NLP Applications
+
+#### Connect with me:
+ shrutigiri41@gmail.com
